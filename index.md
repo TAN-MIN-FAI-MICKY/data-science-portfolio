@@ -37,8 +37,8 @@ The data shows a positive association between normalized feeling temperature and
 
 *Feeling temperature is on the dataset's normalized 0–1 scale. Each point is one day. The positive association does not show that temperature caused higher demand.*
 
-- **Project repository:** [Bike Sharing Demand Analysis](https://github.com/TAN-MIN-FAI-MICKY/data-science-project)
-- **Project status:** Analysis, figures, and reproducibility checks are complete. One classmate reviewed the portfolio, and the feedback-based status update has been published.
+- **Project repository:** [Bike Sharing Demand Analysis](https://github.com/TAN-MIN-FAI-MICKY/data-science-project/tree/main/projects/bike-sharing-demand-analysis)
+- **Project status:** Analysis, figures, and reproducibility checks are complete. The repository now groups this analysis under `projects/bike-sharing-demand-analysis/`. A classmate reviewed the portfolio, and the feedback-based status update has been published.
 - **Limitation:** This observational dataset covers one bike-sharing system and two years. Weather, calendar effects, and other factors vary together, so the results do not establish causation or generalize automatically to other locations.
 
 ## Additional project: Macau Law & Gazette RAG
