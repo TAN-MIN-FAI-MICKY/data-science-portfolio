@@ -70,6 +70,32 @@ The project source registry links to official Macau Legal Affairs Bureau and Gaz
 - **Project status:** Local prototype. The 60-case formal evaluation set is still draft, with zero approved cases and zero formal runs. No formal answer-accuracy score is available.
 - **Limitation:** These counts come from one dated manifest and a partial corpus. Retrieval eligibility does not establish completeness, current validity, or correctness.
 
+## Additional project: Less Context, Better Answers?
+
+*Evaluating Query-Aware Context Compression for Small Language Models (CISC7021, Group 50).*
+
+### Research question
+
+Can a small language model answer questions just as well when it receives less supporting text?
+
+### Approach and findings
+
+We used BM25 (keyword-based ranking) to select passages, sentences, or sentences with their neighbors. We compared three evidence budgets against full context using Qwen2.5-3B-Instruct on 300 held-out questions from the Natural Questions-based Lost in the Middle benchmark.
+
+Full context achieved **49.39% token F1**, compared with **45.70%** for passage selection at a 1,024-token budget and **38.50%** at a 256-token budget. At 256 tokens, passage selection reduced the average evidence length by **86.84%**, but answers had less overlap with the references. Token F1 measures that overlap; higher is better.
+
+![Answer quality versus average evidence tokens](images/nlp-context-compression/quality_vs_evidence.png)
+
+*Token F1 versus mean evidence length for the three compression methods.*
+
+![Exact match and token F1 by selection method and budget](images/nlp-context-compression/heldout_answer_quality.png)
+
+*Answer quality across the same 300 held-out questions.*
+
+- **Project repository:** [NLP context compression results and methodology](https://github.com/TAN-MIN-FAI-MICKY/data-science-project/tree/main/projects/nlp-context-compression).
+- **Status:** Completed group experiment; the portfolio shares aggregate results. The experiment was not rerun for this update.
+- **Limitation:** One benchmark, one prompt, and one model family. The experiment does not establish equivalence with full context.
+
 ## What I plan to improve
 
 Next, I plan to compare weekday and hourly patterns and test whether a carefully evaluated model can predict rental demand. I will continue improving reproducibility and communication based on future project reviews.

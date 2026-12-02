@@ -24,9 +24,10 @@ Record actual classmate feedback and the commit that responds to it in [PEER_FEE
 
 ## Project
 
-This portfolio contains two projects:
+This portfolio contains three projects:
 
 - [Bike Sharing Demand Analysis](https://github.com/TAN-MIN-FAI-MICKY/data-science-project/tree/main/projects/bike-sharing-demand-analysis), a notebook-based analysis of Capital Bikeshare demand.
 - [Macau Law & Gazette RAG](https://github.com/TAN-MIN-FAI-MICKY/data-science-project/tree/main/projects/macau-law-rag), a local legal-retrieval prototype with a descriptive corpus-metadata analysis.
+- [Less Context, Better Answers?](https://github.com/TAN-MIN-FAI-MICKY/data-science-project/tree/main/projects/nlp-context-compression) (CISC7021, Group 50), a showcase of the trade-off between supporting text length and answer quality.
 
 The Macau-law project includes source URLs and aggregate counts. Its repository does not include raw legal snapshots or full legal text because redistribution permission has not been verified.
