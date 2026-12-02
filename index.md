@@ -41,6 +41,35 @@ The data shows a positive association between normalized feeling temperature and
 - **Project status:** Analysis, figures, and reproducibility checks are complete. One classmate reviewed the portfolio, and the feedback-based status update has been published.
 - **Limitation:** This observational dataset covers one bike-sharing system and two years. Weather, calendar effects, and other factors vary together, so the results do not establish causation or generalize automatically to other locations.
 
+## Additional project: Macau Law & Gazette RAG
+
+### Research question
+
+Among the legal snapshots registered in the project's corpus manifest, how many are eligible for article retrieval, and how many article-version records and chains are recorded?
+
+### Method and findings
+
+The analysis reads aggregate counts from the published corpus manifest and its linked article-version package. The manifest for corpus `sha256-d108e2d42e314aed`, generated on 2026-11-22, records 792 source snapshots: 681 retrieval-eligible documents and 111 metadata-only records. The linked version package records 200 article-version records across 186 article chains.
+
+![Retrieval eligibility among registered Macau-law snapshots: 681 of 792 documents are retrieval-eligible, and 111 are metadata-only.](https://raw.githubusercontent.com/TAN-MIN-FAI-MICKY/data-science-project/main/projects/macau-law-rag/assets/visualizations/01-retrieval-eligibility.png)
+
+*Snapshot counts by retrieval eligibility. Unit: documents.*
+
+![Article-version evidence: 200 version records across 186 article chains.](https://raw.githubusercontent.com/TAN-MIN-FAI-MICKY/data-science-project/main/projects/macau-law-rag/assets/visualizations/02-version-evidence-counts.png)
+
+*Version records and article chains. Units: records and chains.*
+
+These counts describe the project's registered corpus only. They do not measure coverage of all Macau law, confirm legal effect, or establish the accuracy of generated legal answers.
+
+### Data source and responsible sharing
+
+The project source registry links to official Macau Legal Affairs Bureau and Gazette pages. This repository includes source URLs and aggregate counts, not raw downloads or full legal-text files. Permission to redistribute every registered full text has not been verified.
+
+- **Project files:** [Macau Law & Gazette RAG](https://github.com/TAN-MIN-FAI-MICKY/data-science-project/tree/main/projects/macau-law-rag)
+- **Project README:** [Research question, methods, data source, and reproducibility](https://github.com/TAN-MIN-FAI-MICKY/data-science-project/blob/main/projects/macau-law-rag/README.md)
+- **Project status:** Local prototype. The 60-case formal evaluation set is still draft, with zero approved cases and zero formal runs. No formal answer-accuracy score is available.
+- **Limitation:** These counts come from one dated manifest and a partial corpus. Retrieval eligibility does not establish completeness, current validity, or correctness.
+
 ## What I plan to improve
 
 Next, I plan to compare weekday and hourly patterns and test whether a carefully evaluated model can predict rental demand. I will continue improving reproducibility and communication based on future project reviews.
