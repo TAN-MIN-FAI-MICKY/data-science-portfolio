@@ -1,9 +1,7 @@
 # Peer Feedback Record
 
-The peer requested anonymity.
-
 - Review date: 2026-12-02
-- Reviewer: Classmate, anonymous
+- Reviewer: Tang I Choi (MC631517)
 - What the reviewer understood as the project's purpose: Study how season, weather, and feeling temperature relate to daily bike-sharing demand.
 - Main finding the reviewer identified: Rentals had a positive association with normalized feeling temperature (Pearson correlation 0.63); September 2012 had the highest monthly average, at 7,286 rentals per day.
 - Limitation the reviewer identified: The analysis covers one bike-sharing system over two years and does not establish causation.
