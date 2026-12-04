@@ -17,6 +17,6 @@
 - [x] The classmate could identify the limitation.
 - [x] A status improvement was made in response.
 - [x] Record the feedback-response commit ID.
-- [ ] Submit the portfolio URLs and reflection to the individual Class A forum.
+- [X] Submit the portfolio URLs and reflection to the individual Class A forum.
 
-Submission: Pending individual Class A forum post.
+Submission: Done.
